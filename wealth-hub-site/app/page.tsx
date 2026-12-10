@@ -65,7 +65,7 @@ export default function Home() {
     <header className="header">
       <a className="brand" href="#home" aria-label="Wealth Hub home"><Image src="/wealth-hub-logo.png" alt="Wealth Hub" width={74} height={74} priority/><span>WEALTH <b>HUB</b></span></a>
       <nav className={menuOpen ? 'nav nav-open' : 'nav'}>
-        <a href="#home" onClick={closeMenu}>Home</a><a href="/about" onClick={closeMenu}>About</a><a href="/services" onClick={closeMenu}>Services</a><a href="#work" onClick={closeMenu}>Our approach</a><a href="/wellness" onClick={closeMenu}>Wellness</a><a href="/contact" onClick={closeMenu}>Contact</a>
+        <a href="#home" onClick={closeMenu}>Home</a><a href="/about" onClick={closeMenu}>About</a><a href="/services" onClick={closeMenu}>Services</a><a href="/portfolio" onClick={closeMenu}>Portfolio</a><a href="#work" onClick={closeMenu}>Our approach</a><a href="/wellness" onClick={closeMenu}>Wellness</a><a href="/contact" onClick={closeMenu}>Contact</a>
       </nav>
       <a className="header-cta" href="/contact">Start a project <ArrowUpRight size={15}/></a>
       <button className="menu-btn" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">{menuOpen ? <X/> : <Menu/>}</button>
